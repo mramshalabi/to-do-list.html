@@ -1,0 +1,83 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <!--- This is a simple to-do list webpage -->
+    <!---defining meta information about the webpage -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content = "website to-do list">
+        <meta name="language" content="english">
+        <title> To-do List </title>
+        <!--Creating a style for the to do list-->
+        <style>
+            table { 
+                border-collapse: collapse;
+                width: 65%;
+                margin: auto;
+                background-color: lightgrey;
+            }
+            table th, td {
+                border:7px solid pink;   
+            }
+            th, td {
+                padding: 20px;
+                text-align: left;
+            }
+            caption {
+                font: Times New Roman;
+                font-size: 30px;
+                font-style: italic;
+                font-weight: bold;
+                color:black;
+            }
+        </style>
+    </head>
+    <!--- to be shown on the webpage -->
+    <!--- creating a table to display the to do list -->
+    <!--- heaing of the table -->
+    <body>
+        <table>
+            <caption> To-do List </caption>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Priority</th>
+                    <th>Deadline</th>
+                </tr>
+            </thead>
+            <!--- puttint in my tasks 
+            from taks to priority to deadline-->
+            <tbody>
+                <tr>
+                    <td>Review a few chapters of code</td>
+                    <td>High</td>
+                    <td>Early evening</td>
+                </tr>
+                <tr>
+                    <td> Pilates class</td>
+                    <td> Medium</td>
+                    <td> 5:30 pm</td>
+                </tr>
+                <tr>
+                    <td>Begin new coding project</td>
+                    <td>High</td>
+                    <td>Around 7/7:30pm</td>
+                </tr>
+                <tr>
+                    <td>Read 2 chapters from my book</td>
+                    <td>Low</td>
+                    <td>Before bed</td>
+                </tr>
+                <tr>
+                    <td>Edit content for the business page</td>
+                    <td>Medium</td>
+                    <td>Before I start reading</td>
+                </tr>
+                <tr>
+                    <td>Prepare a draft post</td>
+                    <td>Low</td>
+                    <td>Tomorrow at 2pm, post at 4pm</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
